@@ -1,0 +1,14 @@
+.next/types/app/layout.ts(2,24): error TS2307: Cannot find module '../../../app/layout.js' or its corresponding type declarations.
+.next/types/app/layout.ts(5,29): error TS2307: Cannot find module '../../../app/layout.js' or its corresponding type declarations.
+.next/types/app/page.ts(2,24): error TS2307: Cannot find module '../../../app/page.js' or its corresponding type declarations.
+.next/types/app/page.ts(5,29): error TS2307: Cannot find module '../../../app/page.js' or its corresponding type declarations.
+src/components/cleaning/CleaningTracker.tsx(57,56): error TS7006: Parameter 'entry' implicitly has an 'any' type.
+src/components/items/ItemTracker.tsx(36,29): error TS18046: 'history' is of type 'unknown'.
+src/components/items/ItemTracker.tsx(52,22): error TS18046: 'history' is of type 'unknown'.
+src/components/items/ItemTracker.tsx(52,35): error TS7006: Parameter 'entry' implicitly has an 'any' type.
+src/models/Cleaning.ts(24,5): error TS2349: This expression is not callable.
+  Type 'Record<string, any>' has no call signatures.
+src/models/Cleaning.ts(24,5): error TS2722: Cannot invoke an object which is possibly 'undefined'.
+src/models/Cleaning.ts(26,5): error TS2349: This expression is not callable.
+  Type 'Record<string, any>' has no call signatures.
+src/models/Cleaning.ts(26,5): error TS2722: Cannot invoke an object which is possibly 'undefined'.
